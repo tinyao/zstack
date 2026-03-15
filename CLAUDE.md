@@ -22,6 +22,13 @@ gstack/
 ├── plan-ceo-review/ # /plan-ceo-review skill
 ├── plan-eng-review/ # /plan-eng-review skill
 ├── retro/           # Retrospective skill
+├── social-post/     # Social media post creation (LinkedIn, X, YouTube)
+├── content-cal/     # Content calendar planning (weekly/monthly)
+├── collateral/      # Sales collateral (datasheets, briefs, whitepapers, battlecards)
+├── case-study/      # Case study packaging (multi-format output)
+├── event-plan/      # Trade show & event planning
+├── event-copy/      # Event-related content (campaigns, emails, recaps)
+├── marketing-strategy/ # Marketing strategy orchestrator
 ├── setup            # One-time setup: build binary + symlink skills
 ├── SKILL.md         # Browse skill (Claude discovers this)
 └── package.json     # Build scripts for browse
